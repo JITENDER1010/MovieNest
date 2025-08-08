@@ -68,3 +68,19 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# Features
+ - Login/singup page
+   - signup/ signin
+   - redirect to Broswer Page
+ - Browse after Authentication
+ - Header
+ - Main Movie 
+    - Trailer in background 
+    - Tittle & Description
+    - MovieSuggestions 
+      - MovieList * N
+ - Netflix GPT 
+   - Search Bar 
+   - Movie Suggestions 
